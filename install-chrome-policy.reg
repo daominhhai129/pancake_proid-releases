@@ -1,0 +1,18 @@
+Windows Registry Editor Version 5.00
+
+; Pancake Light Redesign - Chrome Policy (CRX3 tu host tren GitHub Pages)
+; Luu y: Neu may Windows chua join Domain / Entra ID, ban can bo sung
+; CloudManagementEnrollmentToken (Chrome Enterprise Core mien phi) de Chrome
+; cho phep ep cai extension ngoai Store.
+; Bo dau ; o dong duoi va dien token neu dung Chrome Enterprise Core:
+; [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+; "CloudManagementEnrollmentToken"="DAN_TOKEN_CUA_BAN_VAO_DAY"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallForcelist]
+"1"="ppecaadbinpmhmmfnkahhfdjcobhgmbh;https://daominhhai129.github.io/pancake_proid-releases/update.xml"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallAllowlist]
+"1"="ppecaadbinpmhmmfnkahhfdjcobhgmbh"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallSources]
+"1"="https://daominhhai129.github.io/pancake_proid-releases/*"
