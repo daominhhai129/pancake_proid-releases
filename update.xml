@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
   <app appid="ppecaadbinpmhmmfnkahhfdjcobhgmbh">
-    <updatecheck codebase="https://daominhhai129.github.io/pancake_proid-releases/pancake-redesign.crx" version="1.7.1" prodversionmin="120" />
+    <updatecheck codebase="https://daominhhai129.github.io/pancake_proid-releases/pancake-redesign.crx" version="1.8.0" prodversionmin="120" />
   </app>
 </gupdate>
